@@ -1,0 +1,76 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: url(kepek/hatter.jpg);
+    background-repeat: repeat;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 2fr 2fr;
+    grid-template-areas:
+    "h h h"
+    "n ar as"
+    "f f f";
+    width: 60%;
+    margin: auto;
+    background-color: white;
+}
+
+header{
+    grid-area: h;
+    text-align: center;
+    background-image: url(kepek/fejlec.jpg);
+    padding-bottom: 20px;
+    padding-top: 40px;
+    color: aliceblue;
+}
+
+nav{
+    grid-area: n;
+}
+
+nav a{
+    text-decoration: none;
+}
+
+nav ul li{
+    list-style-type: none;
+}
+
+article{
+    grid-area: ar;
+}
+
+aside{
+    grid-area: as;
+    padding-top: 50px;
+    padding-bottom: 40px;
+}
+
+footer{
+    grid-area: f;
+    text-align: center;
+    background-color: rgb(19, 160, 255);
+    padding: 15px;
+}
+
+@media screen and (max-width: 700px) {
+    main{
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "h"
+        "n"
+        "ar"
+        "as"
+        "f";
+        font-size: calc(10px + 3vw);
+    }
+}
